@@ -47,5 +47,5 @@ No build step or package installation is required.
 
 - HTML5
 - CSS3 (CSS Custom Properties, Grid, Flexbox)
-- Vanilla JavaScript (ES6+)
-- [Font Awesome 6](https://fontawesome.com/) (via CDN)
+-  JavaScript
+
